@@ -9,11 +9,59 @@ This workspace contains a full food delivery app split into three parts:
 
 ## Project Structure
 
+
 ```text
 Food_Delivery/
-|-- backend/        # API server
-|-- fronted/        # Customer frontend
-|-- admin/admin/    # Admin panel
+├── README.md
+├── backend/
+│   ├── package.json
+│   ├── server.js
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   └── uploads/
+├── fronted/
+│   ├── package.json
+│   ├── vite.config.js
+│   ├── public/
+│   └── src/
+│       ├── App.jsx
+│       ├── Components/
+│       │   ├── AppDownload/
+│       │   ├── Exploremenu/
+│       │   ├── FoodDisplay/
+│       │   ├── Fooditem/
+│       │   ├── Footer/
+│       │   ├── Header/
+│       │   ├── LoginPopup/
+│       │   ├── Navbar/
+│       │   └── Push/
+│       ├── Context/
+│       ├── Pages/
+│       │   ├── Cart/
+│       │   ├── Home/
+│       │   ├── MyOrders/
+│       │   ├── Placeorder/
+│       │   └── Verify/
+│       └── assets/
+├── admin/
+│   └── admin/
+│       ├── package.json
+│       ├── vite.config.js
+│       ├── public/
+│       └── src/
+│           ├── App.jsx
+│           ├── Components/
+│           │   ├── Navbar/
+│           │   ├── Sidebar/
+│           │   └── Push/
+│           ├── Pages/
+│           │   ├── Add/
+│           │   ├── List/
+│           │   └── Orders/
+│           └── assets/
 ```
 
 ## Prerequisites
